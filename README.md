@@ -12,7 +12,7 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{arabic}
+    \setmainfont{Noto Naskh Arabic}
 
 The Regular and Bold files were made from the variable font `NotoNaskhArabic[wght].ttf` with fontTools, at weights 400 and 700.
 
